@@ -20,7 +20,7 @@ Research on computer vision and machine learning for video-based clinical gait a
 
 - **Ph.D. in Engineering**, University of Tsukuba, Japan, *April 2022 – March 2025*  
   International Master's/Doctoral Program in Intelligent and Mechanical Interaction Systems (IMIS).  
-  **Dissertation:** *A Study on Classifying Gait Impairment through Spatiotemporal Analysis of Video*.  
+  **Dissertation:** [*A Study on Classifying Gait Impairment through Spatiotemporal Analysis of Video*](https://hdl.handle.net/2241/0002017193).  
   **Supervisor:** Prof. Yoshihiro Kuroda.
 - **M.Eng. in Engineering**, Kanazawa University, Japan, *April 2020 – March 2022*.
 - **B.Eng. in Computer Science and Technology**, Inner Mongolia University of Technology, China, *September 2014 – June 2018*.
