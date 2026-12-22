@@ -129,6 +129,12 @@
   "references": [],
   "publications": [
     {
+      "name": "ClinicalGated: Gait Video Classification of Adult Spinal Deformity as a Potential Functional Adjunct to Spinal Imaging",
+      "publisher": "Meta-Radiology",
+      "releaseDate": "2026-10-29",
+      "website": "https://doi.org/10.1016/j.metrad.2026.100249"
+    },
+    {
       "name": "Clinical knowledge-guided attention for gait-based adult spinal deformity assessment from monocular video",
       "publisher": "Journal of Medical Imaging",
       "releaseDate": "2026-10-08",
@@ -142,8 +148,8 @@
     },
     {
       "name": "CanonFuse3D: Human-Centric Canonical Fusion for Calibration-Free Dual-View 3D Pose Estimation in Skiing Videos",
-      "publisher": "MMSports 2026 (accepted)",
-      "releaseDate": "2026-08-12",
+      "publisher": "MMSports 2026 (oral presentation)",
+      "releaseDate": "2026-11-10",
       "website": "https://openreview.net/forum?id=3wYSjU8saK"
     },
     {

@@ -42,7 +42,7 @@ Peer-reviewed journal articles and conference papers are listed below, most rece
 {% if post.category == 'journals' %}
 {% assign paper_citation = post.citation | default: post.title %}
 {% assign paper_citation = paper_citation | replace: 'Chen K X', '<strong>Chen K X</strong>' | replace: 'Chen K,', '<strong>Chen K</strong>,' | replace: 'K. Chen', '<strong>K. Chen</strong>' %}
-<li>{{ paper_citation }} {% if post.paperurl %}<a href="{{ post.paperurl }}">[Paper]</a>{% endif %} <a href="{{ base_path }}{{ post.url }}">[Details]</a></li>
+<li>{{ paper_citation }} {% if site.data.venue_metrics[post.venue] %}<em>({{ site.data.venue_metrics[post.venue] }})</em>{% endif %} {% if post.paperurl %}<a href="{{ post.paperurl }}">[Paper]</a>{% endif %} <a href="{{ base_path }}{{ post.url }}">[Details]</a></li>
 {% endif %}
 {% endfor %}
 </ol>
@@ -54,7 +54,7 @@ Peer-reviewed journal articles and conference papers are listed below, most rece
 {% if post.category == 'conferences' %}
 {% assign paper_citation = post.citation | default: post.title %}
 {% assign paper_citation = paper_citation | replace: 'Chen K X', '<strong>Chen K X</strong>' | replace: 'Chen K,', '<strong>Chen K</strong>,' | replace: 'K. Chen', '<strong>K. Chen</strong>' %}
-<li>{{ paper_citation }} {% if post.status == 'accepted' %}<em>(Accepted; forthcoming.)</em>{% endif %} {% if post.paperurl %}<a href="{{ post.paperurl }}">[Paper]</a>{% endif %} <a href="{{ base_path }}{{ post.url }}">[Details]</a></li>
+<li>{{ paper_citation }} {% if post.status == 'accepted' %}<em>(Accepted; forthcoming.)</em>{% endif %} {% if site.data.venue_metrics[post.venue] %}<em>({{ site.data.venue_metrics[post.venue] }})</em>{% endif %} {% if post.paperurl %}<a href="{{ post.paperurl }}">[Paper]</a>{% endif %} <a href="{{ base_path }}{{ post.url }}">[Details]</a></li>
 {% endif %}
 {% endfor %}
 </ol>
@@ -67,8 +67,8 @@ For the latest bibliographic information, see my [Google Scholar profile]({{ sit
 
 ## Selected Research Projects
 
-- **Interpretable clinical gait analysis:** Video-based adult spinal deformity assessment using phase-aware motion representations and clinical knowledge-guided attention, including *PhaseMix*, *FilterNet*, and related clinical gait studies.
-- **3D human motion analysis for outdoor skiing:** Human-centric canonicalization and calibration-free dual-view 3D pose fusion from moving-camera video (*CanonFuse3D*, MMSports 2026, accepted).
+- **Interpretable clinical gait analysis:** Video-based adult spinal deformity assessment using phase-aware motion representations and clinical knowledge-guided attention, including *PhaseMix*, *FilterNet*, *ClinicalGated*, and related clinical gait studies.
+- **3D human motion analysis for outdoor skiing:** Human-centric canonicalization and calibration-free dual-view 3D pose fusion from moving-camera video (*CanonFuse3D*, MMSports 2026, oral presentation).
 - **Compensatory head motion during driving:** Multi-view analysis of head movement and visual-scanning behavior under simulated visual-field limitations (*ongoing*).
 - **Image-guided electrosurgical navigation:** Collaborative work on CNN-based identification of instrument–tissue contact frames for tracing incision trajectories.
 

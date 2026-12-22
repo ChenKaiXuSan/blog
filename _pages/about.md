@@ -22,20 +22,23 @@ Learn more on the [Research](./research/) page.
 
 ## Selected Recent Publications
 
-- **Chen et al.**, [Clinical knowledge-guided attention for gait-based adult spinal deformity assessment from monocular video](https://doi.org/10.1117/1.JMI.13.5.054002). *Journal of Medical Imaging*, 13(5), 054002, **2026**.
-- **Wang, Chen, Ienaga, and Kuroda**, [Incision trajectory tracing for electrosurgical navigation by CNN-based knife contacting frames extraction method](https://doi.org/10.1016/j.cmpb.2026.109612). *Computer Methods and Programs in Biomedicine*, 286, 109612, **2026**.
-- **Chen et al.**, [CanonFuse3D: Human-Centric Canonical Fusion for Calibration-Free Dual-View 3D Pose Estimation in Skiing Videos](https://openreview.net/forum?id=3wYSjU8saK). *MMSports 2026 (ACM Multimedia Workshop)*, **accepted for oral presentation**.
-- **Chen et al.**, [PhaseMix: A Periodic Motion Fusion Method for Adult Spinal Deformity Classification](https://ieeexplore.ieee.org/document/10714330). *IEEE Access*, **2024**.
+- **Chen, Xie, et al.**, [ClinicalGated: Gait Video Classification of Adult Spinal Deformity as a Potential Functional Adjunct to Spinal Imaging](https://doi.org/10.1016/j.metrad.2026.100249). *Meta-Radiology*, 4(4), 100249, **2026**. {{ site.data.venue_metrics["Meta-Radiology"] }}.
+- **Chen et al.**, [Clinical knowledge-guided attention for gait-based adult spinal deformity assessment from monocular video](https://doi.org/10.1117/1.JMI.13.5.054002). *Journal of Medical Imaging*, 13(5), 054002, **2026**. {{ site.data.venue_metrics["Journal of Medical Imaging"] }}.
+- **Wang, Chen, Ienaga, and Kuroda**, [Incision trajectory tracing for electrosurgical navigation by CNN-based knife contacting frames extraction method](https://doi.org/10.1016/j.cmpb.2026.109612). *Computer Methods and Programs in Biomedicine*, 286, 109612, **2026**. {{ site.data.venue_metrics["Computer Methods and Programs in Biomedicine"] }}.
+- **Chen et al.**, [CanonFuse3D: Human-Centric Canonical Fusion for Calibration-Free Dual-View 3D Pose Estimation in Skiing Videos](https://openreview.net/forum?id=3wYSjU8saK). *MMSports 2026 (ACM Multimedia Workshop)*, **oral presentation**.
+- **Chen et al.**, [PhaseMix: A Periodic Motion Fusion Method for Adult Spinal Deformity Classification](https://ieeexplore.ieee.org/document/10714330). *IEEE Access*, 12, 152358–152376, **2024**. {{ site.data.venue_metrics["IEEE Access"] }}.
 
 See the full [Publications](./publications/) page or my [Google Scholar profile](https://scholar.google.com/citations?user=kpNboagAAAAJ).
 
 ## News
 
+- **Nov 2026** — Oral presentation of **CanonFuse3D** at *MMSports 2026*, co-located with ACM Multimedia 2026. [Paper](https://openreview.net/forum?id=3wYSjU8saK)
+- **Oct 2026** — **ClinicalGated** was published online in *Meta-Radiology*. [Article](https://doi.org/10.1016/j.metrad.2026.100249)
 - **Oct 2026** — Our clinical knowledge-guided gait analysis study was published in *Journal of Medical Imaging*. [Article](https://doi.org/10.1117/1.JMI.13.5.054002)
 - **Aug 2026** — Our electrosurgical navigation study was published online in *Computer Methods and Programs in Biomedicine*. [Article](https://doi.org/10.1016/j.cmpb.2026.109612)
-- **Aug 2026** — **CanonFuse3D** was accepted at *MMSports 2026*, co-located with ACM Multimedia 2026, with an oral presentation scheduled. [Paper](https://openreview.net/forum?id=3wYSjU8saK)
+- **Aug 2026** — **CanonFuse3D** was accepted at *MMSports 2026*, co-located with ACM Multimedia 2026, for oral presentation. [Paper](https://openreview.net/forum?id=3wYSjU8saK)
 - **Apr 2026** — Our clinical knowledge-guided attention framework appeared in *SPIE Medical Imaging 2026: Image Processing*. [Proceedings paper](https://doi.org/10.1117/12.3083822)
 - **Jan 2026** — **FilterNet** appeared in the *ICEIC 2026* proceedings. [Paper](https://doi.org/10.1109/ICEIC69189.2026.11386438)
 - **Dec 2025** — Co-authored *Feel What You See*, demonstrated at *SIGGRAPH Asia 2025 Emerging Technologies*. [Paper](https://doi.org/10.1145/3757373.3763768)
 
-*Last updated: October 2026.*
+*Last updated: December 2026.*

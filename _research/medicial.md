@@ -17,5 +17,6 @@ I study **spatiotemporal learning**, **phase-aware motion representations**, and
 - **PhaseMix (2024):** Periodic motion fusion to improve gait-video classification. [*IEEE Access*](https://ieeexplore.ieee.org/document/10714330)
 - **FilterNet (2026):** Selection of phase-relevant frames for periodic motion analysis. [*ICEIC 2026*](https://doi.org/10.1109/ICEIC69189.2026.11386438)
 - **Clinical knowledge-guided attention (2026):** An anatomy-informed attention framework evaluated on monocular gait videos. [*SPIE Medical Imaging*](https://doi.org/10.1117/12.3083822) · [*Journal of Medical Imaging*](https://doi.org/10.1117/1.JMI.13.5.054002)
+- **ClinicalGated (2026):** Gated fusion of clinician-defined body regions with gait video. [*Meta-Radiology*](https://doi.org/10.1016/j.metrad.2026.100249)
 
 These methods are intended as **research tools for quantitative assessment and potential screening support**, not replacements for clinical diagnosis.
