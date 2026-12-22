@@ -1,11 +1,11 @@
 # Venue metrics shown next to each publication (publication list, paper page, CV, homepage).
 # Keys must match the `venue` field in _publications/. Venues without an entry show no metric.
-# Impact factors are 2025 Journal Impact Factors (JCR 2026 release). Update once a year in June.
-"Meta-Radiology": "2025 Impact Factor: 13.3"
-"Journal of Medical Imaging": "2025 Impact Factor: 2.3"
-"Computer Methods and Programs in Biomedicine": "2025 Impact Factor: 6.4"
-"IEEE Access": "2025 Impact Factor: 4.2"
-"Frontiers in Neuroscience": "2025 Impact Factor: 4.0"
+# Impact factors and quartiles are 2025 Journal Impact Factor values (JCR 2026 release). Update once a year in June.
+"Meta-Radiology": "2025 Impact Factor: 13.3, JCR Q1"
+"Journal of Medical Imaging": "2025 Impact Factor: 2.3, JCR Q2"
+"Computer Methods and Programs in Biomedicine": "2025 Impact Factor: 6.4, JCR Q1 in Biomedical Engineering"
+"IEEE Access": "2025 Impact Factor: 4.2, JCR Q2"
+"Frontiers in Neuroscience": "2025 Impact Factor: 4.0, JCR Q2"
 "IEICE TRANSACTIONS on Information and Systems": "2025 Impact Factor: 0.8"
 # The rank belongs to the host conference, not to the Emerging Technologies program.
 "SIGGRAPH Asia 2025 Emerging Technologies": "Host conference SIGGRAPH Asia: ICORE2026 A*"
