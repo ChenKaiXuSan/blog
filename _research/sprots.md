@@ -17,6 +17,6 @@ For **outdoor skiing**, I study moving-camera video processing, cross-view pose 
 
 ### Publication
 
-- **CanonFuse3D (MMSports 2026, oral presentation):** *Human-Centric Canonical Fusion for Calibration-Free Dual-View 3D Pose Estimation in Skiing Videos.* [Paper on OpenReview](https://openreview.net/forum?id=3wYSjU8saK) · [ACM Multimedia 2026 program](https://2026.acmmm.org/site/technical-programme.html)
+- **CanonFuse3D (MMSports 2026, oral presentation):** *Human-Centric Canonical Fusion for Calibration-Free Dual-View 3D Pose Estimation in Skiing Videos.* [ACM Digital Library paper](https://doi.org/10.1145/3841455.3841535) · [ACM Multimedia 2026 program](https://2026.acmmm.org/site/technical-programme.html)
 
 This work is ongoing; evaluation protocols and recording setups continue to be refined for robust outdoor motion analysis.
