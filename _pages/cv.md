@@ -28,7 +28,8 @@ Research on computer vision and machine learning for video-based clinical gait a
   **Thesis:** *Conditions Based Generative Adversarial Networks with Attention Module*.  
   **Supervisor:** Prof. Satoshi Yamane.
 - **B.Eng. in Software Engineering**, Inner Mongolia University of Technology, China, *September 2014 – June 2018*  
-  **Thesis:** [*Design and Implementation of a Movie Information Search Tool*]({{ base_path }}/files/BEng_Thesis_Chen_2018.pdf) (in Chinese).
+  **Thesis:** [*Design and Implementation of a Movie Information Search Tool*]({{ base_path }}/files/BEng_Thesis_Chen_2018.pdf) (in Chinese).  
+  **Supervisors:** Assoc. Prof. Ruiqiang Ma and Zhenduo Liu.
 
 ## Research Interests
 
