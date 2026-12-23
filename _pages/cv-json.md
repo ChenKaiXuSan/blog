@@ -1,6 +1,6 @@
 ---
 permalink: /cv-json/
-redirect_to: /blog/cv/
+redirect_to: /cv/
 redirect_from:
   - /resume-json
 ---
