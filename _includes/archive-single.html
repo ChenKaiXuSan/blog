@@ -59,6 +59,11 @@
     <div itemprop="description">{{ post.excerpt | markdownify }}<p><strong><a href="{{ base_path }}{{ post.url }}" rel="permalink">Read more</a></strong></p></div>
     {% endif %}
     
+    {% if post.key_papers %}
+    {% if post.key_papers.size > 1 %}{% assign key_label = "**Key papers:** " %}{% else %}{% assign key_label = "**Key paper:** " %}{% endif %}
+    {{ post.key_papers | join: ", " | prepend: key_label | markdownify }}
+    {% endif %}
+
     {% if post.citation or post.paperurl or post.slidesurl or post.bibtexurl %}
     <p>
     {% include components/citations.html

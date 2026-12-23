@@ -3,6 +3,8 @@ title: "Driver Behavior & Human-Centered Vision"
 excerpt: "Multi-view computer vision for studying how drivers adapt head movement and visual-scanning behavior to restricted visibility."
 collection: research
 order: 3
+key_papers:
+  - "3D face-mesh analysis of compensatory head motions (*IEEE GCCE 2026*)"
 ---
 
 ## Research Overview

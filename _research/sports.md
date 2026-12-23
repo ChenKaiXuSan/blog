@@ -3,6 +3,10 @@ title: "Sports Analytics & Multi-View 3D Human Pose"
 excerpt: "Body-centered 3D motion analysis from mobile and uncalibrated camera views, with an emphasis on real-world skiing."
 collection: research
 order: 2
+key_papers:
+  - "CanonFuse3D (*MMSports 2026*, oral presentation)"
+redirect_from:
+  - /research/sprots/
 ---
 
 ## Research Overview

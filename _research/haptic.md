@@ -3,6 +3,8 @@ title: "Haptic & Multisensory Interaction"
 excerpt: "Collaborative work on intelligent interfaces that connect visual content with thermal and tactile experiences."
 collection: research
 order: 4
+key_papers:
+  - "Feel What You See (*SIGGRAPH Asia 2025 Emerging Technologies*)"
 ---
 
 ## Research Overview
