@@ -13,6 +13,6 @@ Alongside my work in computer vision, I collaborate on **multisensory human–co
 
 A representative project is **Feel What You See**, an interactive system that interprets visual heat cues and produces corresponding non-contact thermal feedback. It illustrates how recognition of visual content can support a responsive multisensory interface.
 
-### Publication
+### Publications
 
-- Xu J, **Chen K**, Kuroda Y, et al. [*Feel What You See: A Novel Sensory Interface Linking Visual Heat Cues and Instant Thermal Feedback*](https://doi.org/10.1145/3757373.3763768). *SIGGRAPH Asia 2025 Emerging Technologies*, 2025.
+- **Feel What You See (2025):** Non-contact thermal feedback driven by visual heat cues in video. [*SIGGRAPH Asia 2025 Emerging Technologies*](https://doi.org/10.1145/3757373.3763768)

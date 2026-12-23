@@ -17,7 +17,7 @@ My clinical motion-analysis work investigates how ordinary gait videos can provi
 
 I study **spatiotemporal learning**, **phase-aware motion representations**, and **clinical knowledge-guided attention**. These methods connect visual cues with domain knowledge—for example, emphasizing joints or body regions identified as diagnostically meaningful by clinicians—while evaluating performance on patient gait recordings.
 
-### Selected Contributions
+### Publications
 
 - **Two-stage video-based CNNs (2023):** Spatiotemporal gait video classification for adult spinal deformity. [*Frontiers in Neuroscience*](https://doi.org/10.3389/fnins.2023.1278584)
 - **PhaseMix (2024):** Periodic motion fusion to improve gait-video classification. [*IEEE Access*](https://ieeexplore.ieee.org/document/10714330)

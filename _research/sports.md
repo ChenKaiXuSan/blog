@@ -19,8 +19,8 @@ My current work develops **calibration-free, human-centric fusion** of multiple 
 
 For **outdoor skiing**, I study moving-camera video processing, cross-view pose alignment, confidence-aware fusion, and temporal refinement. The broader objective is to enable quantitative analysis of body posture, joint kinematics, and movement technique under realistic capture conditions.
 
-### Publication
+### Publications
 
-- **CanonFuse3D (MMSports 2026, oral presentation):** *Human-Centric Canonical Fusion for Calibration-Free Dual-View 3D Pose Estimation in Skiing Videos.* [ACM Digital Library paper](https://doi.org/10.1145/3841455.3841535) · [ACM Multimedia 2026 program](https://2026.acmmm.org/site/technical-programme.html)
+- **CanonFuse3D (2026):** Calibration-free fusion of dual-view 3D pose streams from skiing videos (oral presentation). [*MMSports 2026*](https://doi.org/10.1145/3841455.3841535) · [Program](https://2026.acmmm.org/site/technical-programme.html)
 
 This work is ongoing; evaluation protocols and recording setups continue to be refined for robust outdoor motion analysis.
