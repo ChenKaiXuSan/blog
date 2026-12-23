@@ -34,6 +34,7 @@ See the full [Publications](./publications/) page or my [Google Scholar profile]
 
 - **Nov 2026** — Oral presentation of **CanonFuse3D** at *MMSports 2026*, co-located with ACM Multimedia 2026. [Paper](https://openreview.net/forum?id=3wYSjU8saK)
 - **Oct 2026** — **ClinicalGated** was published online in *Meta-Radiology*. [Article](https://doi.org/10.1016/j.metrad.2026.100249)
+- **Oct 2026** — Our 3D face-mesh analysis of driver head motion appeared in the *IEEE GCCE 2026* proceedings. [Paper](https://doi.org/10.1109/GCCE70022.2026.11819767)
 - **Oct 2026** — Our clinical knowledge-guided gait analysis study was published in *Journal of Medical Imaging*. [Article](https://doi.org/10.1117/1.JMI.13.5.054002)
 - **Aug 2026** — Our electrosurgical navigation study was published online in *Computer Methods and Programs in Biomedicine*. [Article](https://doi.org/10.1016/j.cmpb.2026.109612)
 - **Aug 2026** — **CanonFuse3D** was accepted at *MMSports 2026*, co-located with ACM Multimedia 2026, for oral presentation. [Paper](https://openreview.net/forum?id=3wYSjU8saK)
