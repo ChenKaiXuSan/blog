@@ -65,9 +65,10 @@
     {% endif %}
 
     {% if post.citation or post.paperurl or post.slidesurl or post.bibtexurl %}
+    {% assign list_citation = post.citation | replace: 'Chen K,', '<strong>Chen K</strong>,' %}
     <p>
     {% include components/citations.html
-        citation=post.citation
+        citation=list_citation
         paperurl=post.paperurl
         slidesurl=post.slidesurl
         bibtexurl=post.bibtexurl

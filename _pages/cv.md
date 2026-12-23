@@ -56,7 +56,7 @@ Peer-reviewed journal articles and conference papers are listed below, most rece
 {% if post.category == 'conferences' %}
 {% assign paper_citation = post.citation | default: post.title %}
 {% assign paper_citation = paper_citation | replace: 'Chen K X', '<strong>Chen K X</strong>' | replace: 'Chen K,', '<strong>Chen K</strong>,' | replace: 'K. Chen', '<strong>K. Chen</strong>' %}
-<li>{{ paper_citation }} {% if post.status == 'accepted' %}<em>(Accepted; forthcoming.)</em>{% endif %} {% if site.data.venue_metrics[post.venue] %}<em>({{ site.data.venue_metrics[post.venue] }})</em>{% endif %} {% if post.paperurl %}<a href="{{ post.paperurl }}">[Paper]</a>{% endif %} <a href="{{ base_path }}{{ post.url }}">[Details]</a></li>
+<li>{{ paper_citation }} {% if post.status == 'accepted' %}<em>(Accepted; forthcoming.)</em>{% endif %} {% if post.status == 'oral' %}<em>(Oral presentation.)</em>{% endif %} {% if site.data.venue_metrics[post.venue] %}<em>({{ site.data.venue_metrics[post.venue] }})</em>{% endif %} {% if post.paperurl %}<a href="{{ post.paperurl }}">[Paper]</a>{% endif %} <a href="{{ base_path }}{{ post.url }}">[Details]</a></li>
 {% endif %}
 {% endfor %}
 </ol>

@@ -9,7 +9,7 @@ status: oral
 paperurl: "https://doi.org/10.1145/3841455.3841535"
 bibtexurl: "/blog/files/canonfuse3d-mmsports-2026.bib"
 excerpt: "Oral presentation: calibration-free fusion of complementary 3D pose streams estimated from mobile skiing videos."
-citation: "Chen K, Luo N, Xie C, Naito E, Kimura T, Kitahara I. CanonFuse3D: Human-Centric Canonical Fusion for Calibration-Free Dual-View 3D Pose Estimation in Skiing Videos. MMSports 2026, ACM Multimedia Workshop (oral presentation, 2026)."
+citation: "Chen K, Luo N, Xie C, Naito E, Kimura T, Kitahara I. CanonFuse3D: Human-Centric Canonical Fusion for Calibration-Free Dual-View 3D Pose Estimation in Skiing Videos. Proceedings of the 9th International ACM Workshop on Multimedia Content Analysis in Sports (MMSports 2026), Rio de Janeiro, Brazil, pp. 1–9 (2026). doi:10.1145/3841455.3841535."
 ---
 
 **Oral presentation** (November 10, 2026) at the 2026 International ACM Workshop on Multimedia Content Analysis in Sports (MMSports), co-located with ACM Multimedia 2026.
