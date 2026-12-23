@@ -7,6 +7,7 @@ permalink: /publication/dual-view-ASD-2025/
 date: 2025-07-01
 venue: Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC)
 paperurl: https://ieeexplore.ieee.org/document/11254342
+bibtexurl: "/blog/files/dual-view-ASD-2025.bib"
 citation: 'Tsukumo T, Chen K, Asada T, et al. Spinal Disease Classification Using Deep Learning on Dual-View Videos[C]//Annual International Conference of the IEEE Engineering in Medicine and Biology Society. IEEE Engineering in Medicine and Biology Society. Annual International Conference. 2025, 2025: 1-5.'
 ---
 

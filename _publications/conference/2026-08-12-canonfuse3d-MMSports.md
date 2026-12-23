@@ -7,8 +7,9 @@ date: 2026-11-10
 venue: "MMSports 2026 (ACM Multimedia Workshop)"
 status: oral
 paperurl: "https://openreview.net/forum?id=3wYSjU8saK"
+bibtexurl: "/blog/files/canonfuse3d-mmsports-2026.bib"
 excerpt: "Oral presentation: calibration-free fusion of complementary 3D pose streams estimated from mobile skiing videos."
-citation: "Chen K, Luo N, Kimura T, Naito E, Xie C, Kitahara I. CanonFuse3D: Human-Centric Canonical Fusion for Calibration-Free Dual-View 3D Pose Estimation in Skiing Videos. MMSports 2026, ACM Multimedia Workshop (oral presentation, 2026)."
+citation: "Chen K, Luo N, Xie C, Naito E, Kimura T, Kitahara I. CanonFuse3D: Human-Centric Canonical Fusion for Calibration-Free Dual-View 3D Pose Estimation in Skiing Videos. MMSports 2026, ACM Multimedia Workshop (oral presentation, 2026)."
 ---
 
 **Oral presentation** (November 10, 2026) at the 2026 International ACM Workshop on Multimedia Content Analysis in Sports (MMSports), co-located with ACM Multimedia 2026.

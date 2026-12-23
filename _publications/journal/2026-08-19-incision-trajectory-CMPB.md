@@ -6,6 +6,7 @@ permalink: /publication/incision-trajectory-tracing-2026/
 date: 2026-08-19
 venue: "Computer Methods and Programs in Biomedicine"
 paperurl: "https://doi.org/10.1016/j.cmpb.2026.109612"
+bibtexurl: "/blog/files/incision-trajectory-tracing-2026.bib"
 excerpt: "CNN-based detection of tool–tissue contact in thermal video to improve incision trajectory tracing for surgical navigation."
 citation: "Wang YC, Chen K, Ienaga N, Kuroda Y. Incision trajectory tracing for electrosurgical navigation by CNN-based knife contacting frames extraction method. Computer Methods and Programs in Biomedicine, 286, 109612 (2026). doi:10.1016/j.cmpb.2026.109612."
 ---

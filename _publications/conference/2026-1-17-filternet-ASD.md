@@ -7,6 +7,7 @@ permalink: /publication/filternet-ASD-2026/
 date: 2026-1-17
 venue: 2026 International Conference on Electronics, Information, and Communication (ICEIC)
 paperurl: https://ieeexplore.ieee.org/document/11386438
+bibtexurl: "/blog/files/filternet-ASD-2026.bib"
 citation: 'K. Chen et al., "FilterNet: A Filtered Gait Motion Fusion Network for Classifying Adult Spinal Deformity," 2026 International Conference on Electronics, Information, and Communication (ICEIC), Macau, China, 2026, pp. 1-6, doi: 10.1109/ICEIC69189.2026.11386438.'
 ---
 

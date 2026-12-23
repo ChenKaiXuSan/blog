@@ -7,6 +7,7 @@ permalink: /publication/feel-what-you-see-2025/
 date: 2025-12-14
 venue: SIGGRAPH Asia 2025 Emerging Technologies
 paperurl: https://dl.acm.org/doi/full/10.1145/3757373.3763768
+bibtexurl: "/blog/files/feel-what-you-see-2025.bib"
 citation: 'Xu J, Chen K, Kuroda Y, et al. Feel What You See: A Novel Sensory Interface Linking Visual Heat Cues and Instant Thermal Feedback[M]//Proceedings of the SIGGRAPH Asia 2025 Emerging Technologies. 2025: 1-2.'
 ---
 

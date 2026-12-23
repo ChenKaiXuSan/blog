@@ -6,6 +6,7 @@ permalink: /publication/clinical-knowledge-guided-jmi-2026/
 date: 2026-10-08
 venue: "Journal of Medical Imaging"
 paperurl: "https://doi.org/10.1117/1.JMI.13.5.054002"
+bibtexurl: "/blog/files/clinical-knowledge-guided-jmi-2026.bib"
 excerpt: "An anatomy-informed attention framework for interpretable adult spinal deformity assessment from monocular gait video."
 citation: "Chen K, Asada T, Miura K, Kadone H, Kikuchi N, Homma Y, Yamazaki M, Kitahara I, Kuroda Y. Clinical knowledge-guided attention for gait-based adult spinal deformity assessment from monocular video. Journal of Medical Imaging, 13(5), 054002 (2026). doi:10.1117/1.JMI.13.5.054002."
 ---
