@@ -13,4 +13,8 @@ This project investigates **compensatory head-motion behavior under simulated vi
 
 The methodological focus is on repeatable measurement of motion amplitude, scanning behavior, and temporal characteristics. The longer-term goal is to support **human-centered assessment of driving behavior** and to better understand how visual constraints change observable motor strategies.
 
+### Publication
+
+- **Chen K**, Li X, Cui Z, Kitahara I, Itoh M. [*3D Face-Mesh Analysis of Compensatory Head Motions for Simulated Visual Field Loss Drivers*](https://doi.org/10.1109/GCCE70022.2026.11819767). *IEEE GCCE 2026*, 2026.
+
 *Ongoing research project.*
