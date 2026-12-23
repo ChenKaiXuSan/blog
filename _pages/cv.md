@@ -9,6 +9,8 @@ redirect_from:
 
 {% include base_path %}
 
+<img src="{{ base_path }}/images/self_photo.jpg" alt="Kaixu Chen" class="cv-photo"/>
+
 ## Academic Appointment
 
 **Researcher**, [Center for Computational Sciences (CCS)](https://www.ccs.tsukuba.ac.jp/eng/), University of Tsukuba, Japan  
@@ -24,7 +26,7 @@ Research on computer vision and machine learning for video-based clinical gait a
   **Supervisor:** Prof. Yoshihiro Kuroda.
 - **M.Eng. in Engineering**, Kanazawa University, Japan, *April 2020 – March 2022*  
   **Thesis:** *Conditions Based Generative Adversarial Networks with Attention Module*.
-- **B.Eng. in Computer Science and Technology**, Inner Mongolia University of Technology, China, *September 2014 – June 2018*  
+- **B.Eng. in Software Engineering**, Inner Mongolia University of Technology, China, *September 2014 – June 2018*  
   **Thesis:** [*Design and Implementation of a Movie Information Search Tool*]({{ base_path }}/files/BEng_Thesis_Chen_2018.pdf) (in Chinese).
 
 ## Research Interests
@@ -33,7 +35,7 @@ Computer vision; human motion analysis; video understanding; multi-view 3D human
 
 ## Publications
 
-Peer-reviewed journal articles and conference papers are listed below, most recent first within each category. The list is generated from the site's publication records; **my name is emphasized** in the citations.
+Peer-reviewed journal articles and conference papers are listed below, most recent first within each category.
 
 {% assign sorted_publications = site.publications | sort: 'date' | reverse %}
 
@@ -71,7 +73,7 @@ For the latest bibliographic information, see my [Google Scholar profile]({{ sit
 
 - **Interpretable clinical gait analysis:** Video-based adult spinal deformity assessment using phase-aware motion representations and clinical knowledge-guided attention, including *PhaseMix*, *FilterNet*, *ClinicalGated*, and related clinical gait studies.
 - **3D human motion analysis for outdoor skiing:** Human-centric canonicalization and calibration-free dual-view 3D pose fusion from moving-camera video (*CanonFuse3D*, MMSports 2026, oral presentation).
-- **Compensatory head motion during driving:** Multi-view analysis of head movement and visual-scanning behavior under simulated visual-field limitations (*ongoing*).
+- **Compensatory head motion during driving:** Multi-view analysis of head movement and visual-scanning behavior under simulated visual-field limitations (*IEEE GCCE 2026*; ongoing).
 - **Image-guided electrosurgical navigation:** Collaborative work on CNN-based identification of instrument–tissue contact frames for tracing incision trajectories.
 
 ## Industry Experience
